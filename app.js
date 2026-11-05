@@ -742,19 +742,28 @@ document.addEventListener('DOMContentLoaded', () => {
   function updateTranscriptHighlight(currentTime) {
     if (currentLanguage === 'summary') return;
 
-    const activeParas = transcriptContentEl.querySelectorAll('.transcript-para-block');
+    const activeParas = Array.from(transcriptContentEl.querySelectorAll('.transcript-para-block'));
     if (!activeParas || activeParas.length === 0) return;
 
     let currentPara = null;
     let currentSent = null;
 
-    activeParas.forEach(p => {
-      const start = parseFloat(p.dataset.start);
-      const end = parseFloat(p.dataset.end);
-      if (currentTime >= start && currentTime < end) {
-        currentPara = p;
+    // Only activate paragraphs once playback reaches the start of speech
+    const firstStart = parseFloat(activeParas[0].dataset.start);
+    const lastEnd = parseFloat(activeParas[activeParas.length - 1].dataset.end);
+    const EPSILON = 0.005; // 5ms tolerance for audio timestamp precision (e.g. 32.299999 vs 32.3)
+
+    if (currentTime >= firstStart - EPSILON && currentTime <= lastEnd + 1.0) {
+      for (let i = 0; i < activeParas.length; i++) {
+        const p = activeParas[i];
+        const pStart = parseFloat(p.dataset.start);
+        const nextStart = (i < activeParas.length - 1) ? parseFloat(activeParas[i + 1].dataset.start) : (parseFloat(p.dataset.end) + 0.1);
+        if (currentTime >= pStart - EPSILON && (currentTime < nextStart - EPSILON || i === activeParas.length - 1)) {
+          currentPara = p;
+          break;
+        }
       }
-    });
+    }
 
     if (currentPara !== lastActivePara) {
       if (lastActivePara) lastActivePara.classList.remove('active-para');
@@ -773,14 +782,25 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     if (currentPara) {
-      const sents = currentPara.querySelectorAll('.transcript-sentence');
-      sents.forEach(s => {
-        const start = parseFloat(s.dataset.start);
-        const end = parseFloat(s.dataset.end);
-        if (currentTime >= start && currentTime <= end) {
-          currentSent = s;
+      const sents = Array.from(currentPara.querySelectorAll('.transcript-sentence'));
+      if (sents.length > 0) {
+        for (let j = 0; j < sents.length; j++) {
+          const s = sents[j];
+          const sStart = parseFloat(s.dataset.start);
+          const nextSentStart = (j < sents.length - 1) ? parseFloat(sents[j + 1].dataset.start) : (parseFloat(currentPara.dataset.end) + 0.1);
+          if (currentTime >= sStart - EPSILON && (currentTime < nextSentStart - EPSILON || j === sents.length - 1)) {
+            currentSent = s;
+            break;
+          }
         }
-      });
+        if (!currentSent) {
+          if (currentTime < parseFloat(sents[0].dataset.start)) {
+            currentSent = sents[0];
+          } else {
+            currentSent = sents[sents.length - 1];
+          }
+        }
+      }
     }
 
     if (currentSent !== lastActiveSent) {
@@ -789,6 +809,8 @@ document.addEventListener('DOMContentLoaded', () => {
       lastActiveSent = currentSent;
     }
   }
+
+  window.updateTranscriptHighlight = updateTranscriptHighlight;
 
   // Audio Player Controls
   function playAudio() {

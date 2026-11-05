@@ -3,7 +3,7 @@
     "id": 1,
     "isHeading": false,
     "start": 31.0,
-    "end": 66.0,
+    "end": 70.0,
     "zh": "大家好，我是余秋雨。我们继续讲中国文化严防极端的一个基本思路，叫中庸之道。中庸你说起来好像很简单，我们取个中间值、取个寻常态就可以了。但在一切问题当中，你怎么知道中间值在哪里？寻常态在哪里？所以儒家认为要达到中庸，必须经历五个步骤。",
     "en": "Hello everyone, I am Yu Qiuyu. Today, we continue our discussion on a fundamental mindset of Chinese culture in guarding against extremes—the Doctrine of the Mean (Zhongyong). Speaking of the Mean, it sounds simple enough: taking the median value and maintaining an ordinary state. But in confronting all manner of complex issues, how do you know where the median value lies, or where the ordinary state is? Therefore, Confucianism maintains that achieving the Mean requires undergoing five essential steps.",
     "zhSentences": [
@@ -35,7 +35,7 @@
       {
         "text": "所以儒家认为要达到中庸，必须经历五个步骤。",
         "start": 59.6,
-        "end": 66.0
+        "end": 70.0
       }
     ],
     "enSentences": [
@@ -62,7 +62,7 @@
       {
         "text": "Therefore, Confucianism maintains that achieving the Mean requires undergoing five essential steps.",
         "start": 59.1,
-        "end": 66.0
+        "end": 70.0
       }
     ]
   },
@@ -184,7 +184,7 @@
     "id": 4,
     "isHeading": false,
     "start": 126.0,
-    "end": 180.0,
+    "end": 182.0,
     "zh": "要洗掉任何一种极端主义的痕迹，这五个步骤很难做到。所以世界上进入极端主义的那些人，他们不是没有听到过中庸，是因为他们达不到这五个步骤。这就像走路一样，中庸之道并不是像走在大路中间那么简单，不是；而是在非常险峻的一种条件下，你走上了一条平衡木。路可能有很多险峻，而且很容易失去平衡，但是你保持了平衡，这就了不起。由于你保持平衡，又启动了整个社会的平衡，这就是中庸之道的价值。",
     "en": "To cleanse oneself of every trace of extremism, these five steps are extraordinarily difficult to fulfill. Those throughout the world who fall into extremism have not necessarily failed to hear about the Mean; rather, they simply cannot achieve these five steps. It is like walking: the Doctrine of the Mean is not as simple as strolling down the center of an open highway. Rather, amid treacherous conditions, you are walking across a balance beam. The terrain is perilous and balance is easily lost, yet you maintain your poise—that is what is truly remarkable. By maintaining your own balance, you set into motion the equilibrium of the entire society. Therein lies the true value of the Doctrine of the Mean.",
     "zhSentences": [
@@ -216,7 +216,7 @@
       {
         "text": "由于你保持平衡，又启动了整个社会的平衡，这就是中庸之道的价值。",
         "start": 171.1,
-        "end": 180.0
+        "end": 182.0
       }
     ],
     "enSentences": [
@@ -253,7 +253,7 @@
       {
         "text": "Therein lies the true value of the Doctrine of the Mean.",
         "start": 175.7,
-        "end": 180.0
+        "end": 182.0
       }
     ]
   },
@@ -261,21 +261,21 @@
     "id": 5,
     "isHeading": false,
     "start": 182.0,
-    "end": 204.0,
+    "end": 208.0,
     "zh": "这里呢我特别需要说一说，我们中国文化和世界上其他古文化相比，和其他重要的文化相比，它能够接受中庸之道的一个非常重要的理由，就是它避开了宗教极端主义。",
     "en": "Here, I particularly need to emphasize that compared with other ancient and significant civilizations of the world, a paramount reason Chinese culture was able to embrace the Doctrine of the Mean is that it steered clear of religious extremism.",
     "zhSentences": [
       {
         "text": "这里呢我特别需要说一说，我们中国文化和世界上其他古文化相比，和其他重要的文化相比，它能够接受中庸之道的一个非常重要的理由，就是它避开了宗教极端主义。",
         "start": 182.0,
-        "end": 204.0
+        "end": 208.0
       }
     ],
     "enSentences": [
       {
         "text": "Here, I particularly need to emphasize that compared with other ancient and significant civilizations of the world, a paramount reason Chinese culture was able to embrace the Doctrine of the Mean is that it steered clear of religious extremism.",
         "start": 182.0,
-        "end": 204.0
+        "end": 208.0
       }
     ]
   },
@@ -468,7 +468,7 @@
     "id": 11,
     "isHeading": false,
     "start": 313.0,
-    "end": 336.0,
+    "end": 337.0,
     "zh": "第四，宗教极端主义一旦形成以后，它就把极端主义当作宗教了，这就增加了更大的盲目性和危险性。请大家注意，就是宗教极端主义形成以后，它的宗教没别的了，就是极端主义了，这样的话呢，就产生了更大的盲目性和危险性。",
     "en": "Fourth, once religious extremism takes root, extremism itself replaces religion. Please take note: once religious extremism forms, the religion contains nothing else except sheer extremism, resulting in vastly magnified blindness and peril.",
     "zhSentences": [
@@ -480,7 +480,7 @@
       {
         "text": "请大家注意，就是宗教极端主义形成以后，它的宗教没别的了，就是极端主义了，这样的话呢，就产生了更大的盲目性和危险性。",
         "start": 323.1,
-        "end": 336.0
+        "end": 337.0
       }
     ],
     "enSentences": [
@@ -492,7 +492,7 @@
       {
         "text": "Please take note: once religious extremism forms, the religion contains nothing else except sheer extremism, resulting in vastly magnified blindness and peril.",
         "start": 320.7,
-        "end": 336.0
+        "end": 337.0
       }
     ]
   },
@@ -500,7 +500,7 @@
     "id": 12,
     "isHeading": false,
     "start": 337.0,
-    "end": 376.0,
+    "end": 377.0,
     "zh": "世界上很多地方、很多国家，为什么永远也不能从恶性竞争当中拔身而出，为什么不能从战壕和战火当中，让老百姓日子过得更好一点？一个非常重要的原因，就是宗教极端主义。你们的宗教的创立过程当中，不是提出过很美好的理想吗？但这个理想为什么老是不能实现呢？极端主义害了你们，害了你们的过程当中又害了宗教。害了你们，害了宗教，倒过来又把世界坑害了。",
     "en": "Why is it that so many regions and countries around the world can never extricate themselves from vicious cycles of rivalry, or deliver their people from the trenches and flames of warfare to live a better life? A critically important reason is religious extremism. During the founding of your faith, didn't you put forth radiant, noble ideals? Why can these ideals never come to fruition? Extremism harms you, and in doing so, it corrupts the religion itself. It harms your people, corrupts your faith, and ultimately brings ruin upon the entire world.",
     "zhSentences": [
@@ -532,7 +532,7 @@
       {
         "text": "害了你们，害了宗教，倒过来又把世界坑害了。",
         "start": 371.1,
-        "end": 376.0
+        "end": 377.0
       }
     ],
     "enSentences": [
@@ -564,7 +564,7 @@
       {
         "text": "It harms your people, corrupts your faith, and ultimately brings ruin upon the entire world.",
         "start": 369.5,
-        "end": 376.0
+        "end": 377.0
       }
     ]
   },
@@ -716,7 +716,7 @@
     "id": 15,
     "isHeading": false,
     "start": 490.0,
-    "end": 544.0,
+    "end": 546.0,
     "zh": "但是在释迦牟尼之后，佛教的传播上也出现了繁琐辩论的极端化倾向，大量智慧的头脑增加了佛教的学究性、门派性，结果只能渐渐衰落了。佛教到后来，那实在是在学究的程度上，在门派的深延上，让常人是难于想象了。当常人难以想象的时候，它的生命力也不够健全了。大家注意，一种学问如果到达了普通人无法靠近的程度，只有极少数的人才去钻研的程度，而专业的人也不可能再去撼动那个巨大结构的时候，这门学问大体上已经走向了衰亡。",
     "en": "Yet after Shakyamuni, Buddhism's dissemination again experienced extremist tendencies toward convoluted, scholastic debate. Influxes of brilliant minds increased Buddhism's scholasticism and sectarian rivalry, ultimately leading to its gradual decline. In its later stages, the scholastic pedantry and deep sectarian divides became unimaginable to ordinary folk. And when a doctrine becomes incomprehensible to the general public, its vitality withers. Take note: when a discipline reaches a point where ordinary people cannot approach it, where only a tiny elite studies it, and even specialists can no longer reshape its unwieldy superstructure, that discipline has largely embarked on its demise.",
     "zhSentences": [
@@ -738,7 +738,7 @@
       {
         "text": "大家注意，一种学问如果到达了普通人无法靠近的程度，只有极少数的人才去钻研的程度，而专业的人也不可能再去撼动那个巨大结构的时候，这门学问大体上已经走向了衰亡。",
         "start": 522.8,
-        "end": 544.0
+        "end": 546.0
       }
     ],
     "enSentences": [
@@ -765,7 +765,7 @@
       {
         "text": "Take note: when a discipline reaches a point where ordinary people cannot approach it, where only a tiny elite studies it, and even specialists can no longer reshape its unwieldy superstructure, that discipline has largely embarked on its demise.",
         "start": 524.9,
-        "end": 544.0
+        "end": 546.0
       }
     ]
   },
