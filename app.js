@@ -314,7 +314,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     items.forEach((lesson) => {
-      const originalIdx = lessons.findIndex(l => l.trackId === lesson.trackId);
+      const originalIdx = lessons.findIndex(l => (l.trackId && lesson.trackId ? l.trackId === lesson.trackId : l.index === lesson.index));
       const itemEl = document.createElement('div');
       itemEl.className = `lesson-item ${originalIdx === currentLessonIndex ? 'active' : ''}`;
       itemEl.dataset.index = originalIdx;
