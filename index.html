@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
   <meta http-equiv="Pragma" content="no-cache">
   <meta http-equiv="Expires" content="0">
@@ -13,7 +13,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Serif+SC:wght@400;600;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
   <!-- Remix Icons -->
   <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=22">
+  <link rel="stylesheet" href="styles.css?v=23">
 </head>
 <body class="dark-theme">
 
@@ -61,14 +61,16 @@
       
       <!-- Top Audio Control Bar -->
       <header class="audio-sticky-header">
-        <button id="mobileMenuBtn" class="mobile-menu-btn" title="课程列表">
-          <i class="ri-menu-line"></i>
-        </button>
-        <div class="current-track-info">
-          <div class="track-badge" id="currentTrackNum">01</div>
-          <div class="track-title-wrap">
-            <h2 id="currentTrackTitle">选择一门课程开始学习</h2>
-            <p id="currentTrackCategory">《中国文化必修课》系列</p>
+        <div class="header-top-row">
+          <button id="mobileMenuBtn" class="mobile-menu-btn" title="课程列表" aria-label="课程列表">
+            <i class="ri-menu-line"></i>
+          </button>
+          <div class="current-track-info">
+            <div class="track-badge" id="currentTrackNum">01</div>
+            <div class="track-title-wrap">
+              <h2 id="currentTrackTitle">选择一门课程开始学习</h2>
+              <p id="currentTrackCategory">《中国文化必修课》系列</p>
+            </div>
           </div>
         </div>
 

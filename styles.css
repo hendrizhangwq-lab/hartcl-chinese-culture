@@ -308,7 +308,14 @@ body.light-theme .dark-icon { display: block; }
   justify-content: space-between;
   gap: 16px;
   box-shadow: var(--shadow-sm);
-  z-index: 5;
+  z-index: 20;
+}
+
+.header-top-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-width: 0;
 }
 
 .current-track-info {
@@ -1440,21 +1447,44 @@ body.light-theme .dark-icon { display: block; }
 /* Mobile Menu Button & Overlay */
 .mobile-menu-btn {
   display: none;
+  position: relative;
   background: var(--bg-card);
   border: 1px solid var(--border-color);
   color: var(--text-primary);
-  width: 40px;
-  height: 40px;
+  width: 44px;
+  height: 44px;
+  min-width: 44px;
+  min-height: 44px;
   border-radius: var(--radius-sm);
   align-items: center;
   justify-content: center;
-  font-size: 20px;
+  font-size: 22px;
   cursor: pointer;
   flex-shrink: 0;
   transition: var(--transition);
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+  user-select: none;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Touch hit area expansion (8px all around = 60px x 60px effective tap zone) */
+.mobile-menu-btn::before {
+  content: '';
+  position: absolute;
+  top: -8px;
+  bottom: -8px;
+  left: -8px;
+  right: -8px;
 }
 
 .mobile-menu-btn:hover {
+  background-color: var(--bg-hover);
+  border-color: var(--accent-gold);
+}
+
+.mobile-menu-btn:active {
+  transform: scale(0.92);
   background-color: var(--bg-hover);
   border-color: var(--accent-gold);
 }
@@ -1502,6 +1532,8 @@ body.light-theme .dark-icon { display: block; }
     z-index: 100;
     box-shadow: 4px 0 24px rgba(0, 0, 0, 0.5);
     transition: left 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    padding-top: max(16px, env(safe-area-inset-top, 16px));
+    padding-bottom: max(16px, env(safe-area-inset-bottom, 16px));
   }
 
   .sidebar.open {
@@ -1517,14 +1549,29 @@ body.light-theme .dark-icon { display: block; }
   .audio-sticky-header {
     flex-direction: column;
     align-items: stretch;
-    padding: 12px 16px;
+    padding-top: calc(max(16px, env(safe-area-inset-top, 16px)) + 8px);
+    padding-bottom: 14px;
+    padding-left: max(16px, env(safe-area-inset-left, 16px));
+    padding-right: max(16px, env(safe-area-inset-right, 16px));
+    gap: 12px;
+  }
+
+  .header-top-row {
+    display: flex;
+    align-items: center;
+    width: 100%;
     gap: 12px;
   }
 
   .current-track-info {
-    width: 100%;
+    flex: 1;
     min-width: 0;
     justify-content: flex-start;
+  }
+
+  .track-title-wrap {
+    min-width: 0;
+    flex: 1;
   }
 
   .track-title-wrap h2 {
@@ -1532,7 +1579,7 @@ body.light-theme .dark-icon { display: block; }
     white-space: nowrap;
     overflow: hidden;
     text-overflow: ellipsis;
-    max-width: 220px;
+    max-width: 100%;
   }
 
   .player-controls {
@@ -1633,7 +1680,10 @@ body.light-theme .dark-icon { display: block; }
 
 @media (max-width: 480px) {
   .audio-sticky-header {
-    padding: 10px 12px;
+    padding-top: calc(max(16px, env(safe-area-inset-top, 16px)) + 8px);
+    padding-bottom: 12px;
+    padding-left: max(12px, env(safe-area-inset-left, 12px));
+    padding-right: max(12px, env(safe-area-inset-right, 12px));
   }
 
   .track-badge {
