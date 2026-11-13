@@ -73,9 +73,9 @@ document.addEventListener('DOMContentLoaded', () => {
     {
       icon: 'ri-menu-line',
       target: () => (window.innerWidth <= 900 ? document.getElementById('mobileMenuBtn') : document.querySelector('#lessonList .lesson-item:first-child') || document.getElementById('lessonList')),
-      title: '第四步：自由选修 24 讲',
-      descZh: '点击左上角 ☰ 菜单(手机端) 或左侧边栏，自由浏览并选择 24 讲精选课程。',
-      descEn: 'Tap top-left ☰ or sidebar to browse and pick any of the 24 modules.'
+      title: '第四步：自由选修全部课程',
+      descZh: '点击左上角 ☰ 菜单(手机端) 或左侧边栏，自由浏览并选修全套精品课程。',
+      descEn: 'Tap top-left ☰ or sidebar to browse and pick any of the course modules.'
     }
   ];
 
@@ -217,11 +217,28 @@ document.addEventListener('DOMContentLoaded', () => {
     showTourStep(0);
   }
 
+  function hasSeenTour() {
+    try {
+      return localStorage.getItem('tourSeen') === 'true' || sessionStorage.getItem('tourSeen') === 'true';
+    } catch (e) {
+      return false;
+    }
+  }
+
+  function markTourSeen() {
+    try {
+      localStorage.setItem('tourSeen', 'true');
+    } catch (e) {}
+    try {
+      sessionStorage.setItem('tourSeen', 'true');
+    } catch (e) {}
+  }
+
   function closeTour() {
     if (!tourModal) return;
     tourModal.classList.remove('active');
     if (tourSpotlight) tourSpotlight.style.display = 'none';
-    sessionStorage.setItem('tourSeen', 'true');
+    markTourSeen();
   }
 
   if (tourNextBtn) {
@@ -249,11 +266,15 @@ document.addEventListener('DOMContentLoaded', () => {
 
   if (tourBackdrop) tourBackdrop.addEventListener('click', closeTour);
 
-  // Auto start tour once per session for first-time visitors
+  // Auto start tour ONLY for first-time visitors (persisted in localStorage)
   const urlParams = new URLSearchParams(window.location.search);
-  if (!sessionStorage.getItem('tourSeen') && !urlParams.has('notour')) {
+  const forceTour = urlParams.has('tour');
+  const skipTour = urlParams.has('notour');
+
+  if ((!hasSeenTour() || forceTour) && !skipTour) {
     setTimeout(() => {
       startTour();
+      markTourSeen();
     }, 500);
   }
 
