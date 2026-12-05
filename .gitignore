@@ -16,6 +16,10 @@ __pycache__/
 venv/
 env/
 
+# Python scripts & local tools
+*.py
+scripts/
+
 # Intermediate build and staging files
 group*_processed.json
 episodes_raw_aligned.json
