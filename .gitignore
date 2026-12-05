@@ -1,0 +1,32 @@
+# Operating System files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.env
+venv/
+env/
+
+# Intermediate build and staging files
+group*_processed.json
+episodes_raw_aligned.json
+lessons/*/whisper_segments.json
+lessons/*/aligned_paragraphs.json
+lessons/*/timed_transcript.json
+lessons/*/transcript_zh.txt
+lessons/*/transcript_en.txt
+lessons/*/*intro.html
+
+# Local temporary documents and spreadsheets
+*.docx
+*.csv
+*课程设计*.md
