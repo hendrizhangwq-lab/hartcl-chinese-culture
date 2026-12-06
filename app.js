@@ -421,12 +421,14 @@ document.addEventListener('DOMContentLoaded', () => {
 
       let highlightsHtml = '';
       highlights.forEach((h, idx) => {
+        const zh = typeof h === 'string' ? h : (h?.zh || '');
+        const en = typeof h === 'string' ? '' : (h?.en || '');
         highlightsHtml += `
           <div class="summary-card-point">
             <div class="point-badge">${idx + 1}</div>
             <div class="point-text">
-              <div class="point-zh">${h.zh}</div>
-              <div class="point-en">${h.en}</div>
+              <div class="point-zh">${zh}</div>
+              ${en ? `<div class="point-en">${en}</div>` : ''}
             </div>
           </div>
         `;

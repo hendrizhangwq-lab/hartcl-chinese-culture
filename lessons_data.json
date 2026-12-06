@@ -9712,6 +9712,64 @@
           "zh": "现代价值：在分化加剧的世界中，中庸之道为国际沟通与社会治理提供了宝贵的协调智慧。",
           "en": "Modern Value: In a polarized world, the Doctrine of the Mean provides invaluable wisdom for international dialogue and governance."
         }
+      ],
+      "vocabulary": [
+        {
+          "word": "中庸之道",
+          "pinyin": "zhōng yōng zhī dào",
+          "en": "Doctrine of the Mean (Zhongyong)",
+          "explanationZh": "儒家核心哲学与修养方法，追求无过无不及、恰如其分的适度与恒常智慧。",
+          "explanationEn": "The core Confucian doctrine emphasizing the golden mean—perfect balance, appropriateness, and dynamic harmony without excess or deficiency."
+        },
+        {
+          "word": "不偏不倚",
+          "pinyin": "bù piān bù yǐ",
+          "en": "Unswerving and Impartial",
+          "explanationZh": "朱熹对「中」的经典释义，指不偏向任何极端、立身端正、准确切中事物核心。",
+          "explanationEn": "Zhu Xi's classic definition of 'Zhong', signifying perfect equilibrium, impartiality, and hitting the mark without deviation."
+        },
+        {
+          "word": "过犹不及",
+          "pinyin": "guò yóu bù jí",
+          "en": "Excess is As Faulty As Deficiency",
+          "explanationZh": "《论语》名言，意为做事情走过了头就像没有达到一样，同样不可取。",
+          "explanationEn": "Confucian axiom meaning that going beyond the proper measure is just as defective as falling short of it."
+        },
+        {
+          "word": "允执厥中",
+          "pinyin": "yǔn zhí jué zhōng",
+          "en": "Earnestly Hold Fast to the Mean",
+          "explanationZh": "《尚书·大禹谟》古代帝王相传之治国心法，意为真诚笃敬地坚守不偏不倚的大道。",
+          "explanationEn": "Ancient sage-kings' guiding precept from the Classic of History, exhorting rulers to faithfully uphold and practice the golden middle way."
+        },
+        {
+          "word": "执两用中",
+          "pinyin": "zhí liǎng yòng zhōng",
+          "en": "Grasp the Extremes and Apply the Mean",
+          "explanationZh": "《中庸》记载舜的智慧，指充分考量事物正反两个极端，进而在实践中选用最适宜的方案。",
+          "explanationEn": "The practical method attributed to Emperor Shun: thoroughly weighing opposing extremes to determine the most harmonious balance in action."
+        },
+        {
+          "word": "极高明而道中庸",
+          "pinyin": "jí gāo míng ér dào zhōng yōng",
+          "en": "Utmost Sublimity Embedded in Daily Moderation",
+          "explanationZh": "《中庸》名句，指最高明的精神境界绝非故弄玄虚，而是体现在寻常生活的踏实笃行之中。",
+          "explanationEn": "Profound aphorism indicating that the highest spiritual sublimity is manifested not in eccentric mysticism, but within ordinary, steady living."
+        },
+        {
+          "word": "集体选择",
+          "pinyin": "jí tǐ xuǎn zé",
+          "en": "Collective Civilizational Choice",
+          "explanationZh": "余秋雨对中庸之道的历史定位，指中华民族历经战乱撕裂后在无意识中达成的大一统生存契约。",
+          "explanationEn": "Yu Qiuyu's characterization of Zhongyong as an intuitive survival contract forged by the Chinese nation across centuries of upheaval."
+        },
+        {
+          "word": "平衡木",
+          "pinyin": "píng héng mù",
+          "en": "Balance Beam (Metaphor for Zhongyong)",
+          "explanationZh": "余秋雨对中庸之道的形象比喻，指出中庸绝非四平八稳的散步，而是两边皆是悬崖的险峻高超技艺。",
+          "explanationEn": "Yu Qiuyu's vivid metaphor illustrating that moderation is not a comfortable stroll, but high-wire artistry on a beam flanked by radical chasms."
+        }
       ]
     },
     "timedTranscript": [
@@ -20361,10 +20419,22 @@
       "gistZh": "余秋雨先生深入剖析了中华文明长寿的第三个核心秘密——“追求统一”。借由德国社会学巨擘马克斯·韦伯的宏大视野，讲座揭示了中国大一统政治并非源于帝王私欲或文人空想，而是深植于长江与黄河这两大母亲河的宏观生态基础。治河即治国，流域生态的整体性决定了中国必须维系高度协调的中央集权，从而构筑起中华文明历经数千年而不解体的生态与制度基石。",
       "gistEn": "Professor Yu Qiuyu investigates the third secret behind the extraordinary endurance of Chinese civilization: the relentless drive toward political and cultural unity. Drawing upon German sociologist Max Weber's pioneering insights, the lecture demonstrates that Chinese unification was not an imperial vanity or literati fancy, but an existential imperative rooted in the ecological dynamics of the Yellow and Yangtze river basins. Harnessing these shared waterways required centralized administrative authority, forging the enduring geopolitical architecture of Grand Unification.",
       "highlights": [
-        "裂痕是伟大文明最常见的墓地：大体量文化一旦长期分裂，内部巨大能量将反噬自身、酿成灭顶之灾，因此必须拥有强大的整合力量。",
-        "马克斯·韦伯的独特洞见：这位西方学术巨擘从两条大河的宏观水利生态切入，破解了中国历史必须追求“大一统”的地理与政治密码。",
-        "“治国”与“治水”的同一性：中文里治理与治水的同一字根，生动印证了统筹跨省大河流域水利是中国必须维系权威中央政府的生态刚需。",
-        "生态理由高于政治与军事表象：大河流域上中下游休戚与共的生存现实，铸就了中华民族根深蒂固、不可动摇的统一心理与制度认同。"
+        {
+          "zh": "裂痕是伟大文明最常见的墓地：大体量文化一旦长期分裂，内部巨大能量将反噬自身、酿成灭顶之灾，因此必须拥有强大的整合力量。",
+          "en": "Fissures as the Graveyard of Civilizations: Once a vast cultural body fractures prolonged, its immense internal energy turns self-destructive; powerful integrative forces are therefore indispensable for survival."
+        },
+        {
+          "zh": "马克斯·韦伯的独特洞见：这位西方学术巨擘从两条大河的宏观水利生态切入，破解了中国历史必须追求“大一统”的地理与政治密码。",
+          "en": "Max Weber's Hydraulic Insight: The eminent sociologist analyzed the macro-ecological water systems of China's two great rivers, unlocking the geographic and political code behind China's imperative toward grand unification."
+        },
+        {
+          "zh": "“治国”与“治水”的同一性：中文里治理与治水的同一字根，生动印证了统筹跨省大河流域水利是中国必须维系权威中央政府的生态刚需。",
+          "en": "Identity of Statecraft and Water Governance: The shared linguistic root in Chinese between governance (治) and water management highlights the ecological necessity of an authoritative central government to oversee trans-provincial river basins."
+        },
+        {
+          "zh": "生态理由高于政治与军事表象：大河流域上中下游休戚与共的生存现实，铸就了中华民族根深蒂固、不可动摇的统一心理与制度认同。",
+          "en": "Ecologically Driven Imperative for Unity: The shared ecological reality connecting the upstream, midstream, and downstream basins created an unshakable collective consciousness and institutional commitment to unity."
+        }
       ],
       "vocabulary": [
         {
@@ -21235,10 +21305,22 @@
       "gistZh": "本讲以秦始皇“书同文”的伟大历史实践为核心，深刻阐述了统一文字如何成为中华文明最顽强的文化基因。余秋雨先生指出，文字统一建立起跨方言、跨地域的“全民族通码”，彻底阻断了古代战争导致的文化自相残杀与历史消亡。同时，讲座由“统一”自然过渡到中华长寿的第四大秘密——“严于秩序”，揭示了中国古人将礼仪秩序作为文明第一要务的超前智慧。",
       "gistEn": "Professor Yu Qiuyu illuminates how script standardization enacted by the Qin Dynasty became the most resilient genetic code of Chinese civilization. By establishing a universal linguistic code across dialects and warring states, unified writing prevented the self-cannibalization and erasure of regional memories that doomed other civilizations. Furthermore, the lecture transitions to the fourth secret of civilizational longevity—a strict commitment to societal order—demonstrating why ancient Chinese philosophy prioritized ritual structure as the supreme safeguard against civilizational decay.",
       "highlights": [
-        "秦始皇“书同文”的历史伟力：在方言繁杂、地域辽阔的大陆上统合文字，为中华文明打造了永不解体的文化基因基座。",
-        "阻断文化的自我消灭：若无统一文字，古代诸侯征战必将以胜者语言强行取缔败者文字，导致各地域历史记忆被逐个抹杀。",
-        "“同文”重于“同宗”：共同的文字心理认同远超单纯的血缘纽带，数千年不绝的方块字是维系大国国民心理的决定性力量。",
-        "严于秩序的文化自觉：从周公制礼到孔子周游，中国先贤将“礼仪秩序”视作社会存续第一要务，有效规避了无序动荡对文明的毁灭。"
+        {
+          "zh": "秦始皇“书同文”的历史伟力：在方言繁杂、地域辽阔的大陆上统合文字，为中华文明打造了永不解体的文化基因基座。",
+          "en": "The Epochal Power of Script Standardization: Qin Shi Huang's policy of unified script across a vast continent of diverse dialects forged an indestructible genetic bedrock for Chinese civilization."
+        },
+        {
+          "zh": "阻断文化的自我消灭：若无统一文字，古代诸侯征战必将以胜者语言强行取缔败者文字，导致各地域历史记忆被逐个抹杀。",
+          "en": "Preventing Cultural Self-Annihilation: Without a unified written script, endless feudal conquests would have eradicated regional languages and literatures, extinguishing collective memory across successive regimes."
+        },
+        {
+          "zh": "“同文”重于“同宗”：共同的文字心理认同远超单纯的血缘纽带，数千年不绝的方块字是维系大国国民心理的决定性力量。",
+          "en": "Common Script Supersedes Bloodline Bonds: Psychological alignment through a shared script vastly surpasses mere blood ties; the unbroken continuity of Chinese characters remains the decisive force binding national consciousness."
+        },
+        {
+          "zh": "严于秩序的文化自觉：从周公制礼到孔子周游，中国先贤将“礼仪秩序”视作社会存续第一要务，有效规避了无序动荡对文明的毁灭。",
+          "en": "Cultural Consciousness of Rigorous Order: From Duke of Zhou's ritual codes to Confucius' teachings, ancient sages prioritized societal order above all else, shielding the civilization from destructive anarchy."
+        }
       ],
       "vocabulary": [
         {
@@ -22224,10 +22306,22 @@
       "gistZh": "余秋雨先生深入探讨了中华文化长寿的第四个支柱——“严于秩序”，并剖析了其核心机制“家国同构”的功与过。讲座从全球考察中目睹的无序惨状切入，盛赞华夏先祖建立精密社会秩序的苦心与智慧；同时深刻揭示以家庭伦理（小秩序）推衍国家政治（大秩序）在公共意识与公共空间构建上的历史局限性与法家权术异化。最后，讲座引入文化本体的第五大长寿秘密——“简化思维”，勾勒出中华文化如轻装行者般质朴通达的生命气象。",
       "gistEn": "Professor Yu Qiuyu probes the fourth pillar of civilizational longevity—a strict commitment to societal order—and critiques its foundational Confucian mechanism, the 'Isomorphism of Family and State' (*Jiaguo Tonggou*). Drawing contrasts from the harrowing urban squalor and anarchy witnessed during his global journeys, he celebrates the ancient Chinese genius for erecting an interconnected system of social stability. However, he also exposes how conflating domestic hierarchy with imperial governance stunted public-sphere awareness. Finally, the lecture introduces the fifth secret—'Simplified Thinking'—illustrating how ancient Chinese philosophy traveled light like an unencumbered pilgrim.",
       "highlights": [
-        "秩序是文明存续的生命线：余秋雨结合中东及南亚考察见闻，指出缺乏精密系统支撑的社会必陷入瘫痪，秩序是人类文明最宝贵的基石。",
-        "“家国同构”的制度发明：孔子与儒家巧妙以人人熟知的家庭血缘伦理（小秩序）为模板，推衍构建出超大规模帝国的政治与社会架构（大秩序）。",
-        "大秩序与小秩序的历史断层：古代“国”常被狭隘理解为皇帝朝廷，导致民众重私人居所而轻公共空间，暴露出传统伦理向公共理性转型的困境。",
-        "文化本体的“简化思维”：作为文明长寿的第五大原因，中国文化摒弃繁琐神学玄论，《周易》开篇以“简易”驭繁复，展现出轻灵精悍的行者风貌。"
+        {
+          "zh": "秩序是文明存续的生命线：余秋雨结合中东及南亚考察见闻，指出缺乏精密系统支撑的社会必陷入瘫痪，秩序是人类文明最宝贵的基石。",
+          "en": "Societal Order as Civilizational Lifeline: Drawing on journeys through the Middle East and South Asia, Yu Qiuyu highlights how societies lacking cohesive systems collapse into paralysis; ordered harmony is humanity's most precious asset."
+        },
+        {
+          "zh": "“家国同构”的制度发明：孔子与儒家巧妙以人人熟知的家庭血缘伦理（小秩序）为模板，推衍构建出超大规模帝国的政治与社会架构（大秩序）。",
+          "en": "The Invention of Isomorphism of Family and State: Confucius and Confucian thinkers ingeniously modeled the vast political architecture of the empire (macro-order) on intimate familial ethics (micro-order)."
+        },
+        {
+          "zh": "大秩序与小秩序的历史断层：古代“国”常被狭隘理解为皇帝朝廷，导致民众重私人居所而轻公共空间，暴露出传统伦理向公共理性转型的困境。",
+          "en": "Historical Tension Between Macro and Micro Orders: In imperial times, the state was often conflated with the dynastic court, encouraging citizens to care deeply for private homes while neglecting public spaces—a dilemma in transitioning to civic virtue."
+        },
+        {
+          "zh": "文化本体的“简化思维”：作为文明长寿的第五大原因，中国文化摒弃繁琐神学玄论，《周易》开篇以“简易”驭繁复，展现出轻灵精悍的行者风貌。",
+          "en": "Civilizational Principle of Simplified Thinking: As the fifth pillar of longevity, Chinese culture rejected burdensome scholastic dogma; the I Ching opens by mastering complexity through simplicity, fostering an agile, pragmatic mindset."
+        }
       ],
       "vocabulary": [
         {
@@ -23645,10 +23739,22 @@
       "gistZh": "余秋雨先生深入解析了中华文化长寿的第五大根本原因——“简化思维”，并大声疾呼“为文化做减法”。从《周易》之“简易”到老子“五千言”以至庄子的诗意寓言，华夏先哲皆以极简主义扫清思想赘疣，赋予文明行者般轻灵长寿的体魄。讲座痛陈以西方哲学体系生搬硬套中国传统的迷思，痛斥当下把厚黑阴谋装点成“传统智慧”的劣质潮流，提倡卸下冗赘包袱，紧紧把握明澈灵动的中国文脉。",
       "gistEn": "Professor Yu Qiuyu decodes the fifth foundational secret of Chinese civilizational longevity: 'Simplified Thinking', issuing a passionate call to 'subtract weight from culture.' From the intuitive simplicity of the *I Ching* and Laozi's minimalist five thousand words to Zhuangzi's luminous parables, ancient masters pruned away intellectual overgrowth, endowing Chinese culture with the lean, agile constitution of an unencumbered pilgrim. Yu passionately refutes the misapplication of Western dialectics to Chinese wisdom and denounces the popular obsession with palace intrigues, urging contemporary readers to shed cultural clutter and reconnect with the luminous artery of genuine heritage.",
       "highlights": [
-        "老子是文化史上的第一清道夫：以五千言树立极简主义典范，洗去繁复神学，奠定后世思想家言简意赅的行者气象。",
-        "华夏风范的独特美学：不应以西方繁复晦涩的哲学体系生搬硬套中国文化，唐诗胜于玄奥理学，文化的生命力在于广泛的心灵接受。",
-        "大道至易至简，小道至繁至密：真正的大智慧通达精炼，过度堆砌概念与考据往往是走向文化窒息的征兆。",
-        "为文化做减法与廓清阴谋文化：破除电视剧对宫廷勾心斗角的虚妄吹嘘，还中国老百姓淳朴善良的原貌，轻装前行方能长寿生辉。"
+        {
+          "zh": "老子是文化史上的第一清道夫：以五千言树立极简主义典范，洗去繁复神学，奠定后世思想家言简意赅的行者气象。",
+          "en": "Laozi as Civilization's Master Road-Sweeper: In just five thousand characters, the Dao De Jing established a paragon of minimalism, stripping away scholastic clutter and bequeathing a crisp, direct philosophical vitality."
+        },
+        {
+          "zh": "华夏风范的独特美学：不应以西方繁复晦涩的哲学体系生搬硬套中国文化，唐诗胜于玄奥理学，文化的生命力在于广泛的心灵接受。",
+          "en": "Unique Aesthetic of Chinese Thought: Chinese philosophy should not be forced into Western scholastic templates; Tang poetry resonates deeper than abstruse metaphysics, for living culture thrives on widespread emotional resonance."
+        },
+        {
+          "zh": "大道至易至简，小道至繁至密：真正的大智慧通达精炼，过度堆砌概念与考据往往是走向文化窒息的征兆。",
+          "en": "Supreme Wisdom is Simple and Direct: Profound truths are luminous and concise; hyper-specialized jargon and obsessive trivia are often symptoms of cultural fatigue and exhaustion."
+        },
+        {
+          "zh": "为文化做减法与廓清阴谋文化：破除电视剧对宫廷勾心斗角的虚妄吹嘘，还中国老百姓淳朴善良的原貌，轻装前行方能长寿生辉。",
+          "en": "Subtraction for Culture and Dispelling Conspiracies: Deconstruct the obsessive melodrama of palace intrigues in popular media, restoring the genuine simplicity and decency of common folk to let culture march forward unburdened."
+        }
       ],
       "vocabulary": [
         {
@@ -24607,10 +24713,22 @@
       "gistZh": "余秋雨先生系统阐发了中国文化长寿的第六大秘密——“淡化竞争”，并确立了“以德作为旗帜”的核心命题。讲座辨析了西方“智性文化”与中华“德性文化”的本质差异：智性虽带来技术的暂时领先与实用效益，但唯有德性文化能赋予文明超越兴亡周期的恒久生命力。通过反思韩非子“德、智、力”的历史三阶段，余先生指出中国传统以《周易》祸福循环与儒家“止于至善”为归宿，将善与爱作为终极精神坐标，从而彻底超越了零和博弈的短命命运。",
       "gistEn": "Professor Yu Qiuyu investigates the sixth secret of civilizational longevity: de-emphasizing zero-sum competition and upholding 'Virtue as the Supreme Banner.' He distinguishes Western 'Intellectual Culture' from Chinese 'Ethical Culture': while intellect drives fleeting technological breakthroughs and material utility, moral character endows civilization with enduring vitality. Analyzing Han Feizi's devolution of 'Virtue, Intellect, and Force,' Yu demonstrates how Chinese philosophy halted the unpredictable wheel of fortune through the Confucian ideal of 'Resting in the Highest Good' (*Zhi Yu Zhi Shan*), anchoring human destiny in eternal benevolence and universal love.",
       "highlights": [
-        "淡化竞争的民间底色：历史上的中华平民社会安居守土，排斥你死我活的零和争斗，追求平淡从容的生活生态。",
-        "德性文化与智性文化的辩证：西方智性文化注重功利与技术赶超，具有相对性与易逝性；中华德性文化注重恒久道义与精神感召，更具时间跨度。",
-        "批判韩非子“德智力”的悲观蜕化：韩非子认为人多必争、终归拳力，中国主流文化则坚持以道德规训智谋与力量，避免沦为丛林蛮荒。",
-        "“止于至善”作为终极坐标：《周易》揭示祸福输赢皆如轮盘无常，唯有崇高的大善大爱方能平息动荡，成就文明千古绵延的福祚。"
+        {
+          "zh": "淡化竞争的民间底色：历史上的中华平民社会安居守土，排斥你死我活的零和争斗，追求平淡从容的生活生态。",
+          "en": "The Grassroots Foundation of De-emphasizing Rivalry: Traditional Chinese folk society settled contentedly on the land, rejecting cutthroat zero-sum strife in favor of peaceful, steady communal harmony."
+        },
+        {
+          "zh": "德性文化与智性文化的辩证：西方智性文化注重功利与技术赶超，具有相对性与易逝性；中华德性文化注重恒久道义与精神感召，更具时间跨度。",
+          "en": "Ethical Culture vs. Purely Intellectual Culture: Western intellectual traditions focus on technical superiority and utilitarian contests, which are easily surpassed; Chinese ethical culture anchors in enduring moral virtue with far greater civilizational span."
+        },
+        {
+          "zh": "批判韩非子“德智力”的悲观蜕化：韩非子认为人多必争、终归拳力，中国主流文化则坚持以道德规训智谋与力量，避免沦为丛林蛮荒。",
+          "en": "Rebutting Han Feizi's Degenerative Realism: Han Feizi cynically asserted that population growth inevitably reduces virtue to raw brute force; mainstream Chinese culture refused this surrender, using morality to discipline both cunning and force."
+        },
+        {
+          "zh": "“止于至善”作为终极坐标：《周易》揭示祸福输赢皆如轮盘无常，唯有崇高的大善大爱方能平息动荡，成就文明千古绵延的福祚。",
+          "en": "'Abiding in Supreme Goodness' as Ultimate Compass: The I Ching reveals that fortune and ruin spin unpredictably like a roulette wheel; only transcendent benevolence can soothe tumult and sustain civilizational longevity."
+        }
       ],
       "vocabulary": [
         {
@@ -25621,10 +25739,22 @@
       "gistZh": "余秋雨先生将中国文化长寿的根本归结为“中国耐力”，并指出这种文明耐力完全投射于每个中国人的集体人格之中。通过对“地大人多、从不远征、追求统一、严于秩序、简化思维、淡化竞争”六大秘密的系统串联，讲座升华至《周易》“厚德载物”与儒家“止于至善”的核心境界。面对西方以“智”见长的科技浪潮，华夏先哲坚决将“德”置于首位，超越技术迭代的焦虑，为中华文明确立了沉稳从容、历久弥新的精神定盘星。",
       "gistEn": "Professor Yu Qiuyu synthesizes the secrets of civilizational longevity under the concept of 'Chinese Endurance,' revealing that this endurance is imprinted upon the collective personality of every Chinese person. Connecting the six pillars—vast territory, no distant conquests, pursuit of unity, commitment to order, simplified thought, and de-emphasized competition—the lecture ascends to the philosophical heights of 'Great Virtue Sustains All Things' (*Hou De Zai Wu*) and 'Resting in the Highest Good' (*Zhi Yu Zhi Shan*). While Western scientism leads in transient intellectual ingenuity, ancient China anchored human destiny in moral virtue, securing an immovable moral compass that outlasts technological revolutions.",
       "highlights": [
-        "文化耐力即人格耐力：中华文明的宏观长寿特征并非虚无飘渺的帝王策论，而是深深融化在每个普通中国人血液里的心理基因。",
-        "无侵略基因的人格证明：中华民族自古安居乐土，热衷商旅交流却毫无掠夺别国领土的本能，彻底打破西方“国强必霸”的偏见。",
-        "“厚德载物”的伟大选择：智力与科技发明永无休止且极易被颠覆超越，唯有将“德”置于首位，才能避免陷入筋疲力竭的追赶焦虑。",
-        "“止于至善”破除恶性循环：面对《周易》揭示的祸福输赢无定之轮，以仁德与大善为归宿，方能让颠簸的人心与社会寻得永久安顿。"
+        {
+          "zh": "文化耐力即人格耐力：中华文明的宏观长寿特征并非虚无飘渺的帝王策论，而是深深融化在每个普通中国人血液里的心理基因。",
+          "en": "Civilizational Endurance as Character Endurance: The macroeconomic longevity of Chinese civilization is not an imperial abstraction, but a living psychological resilience embedded in the character of ordinary Chinese people."
+        },
+        {
+          "zh": "无侵略基因的人格证明：中华民族自古安居乐土，热衷商旅交流却毫无掠夺别国领土的本能，彻底打破西方“国强必霸”的偏见。",
+          "en": "Proof of a Non-Aggressive Civilizational Essence: Cherishing ancestral homesteads and peaceful trade, the Chinese people historically lacked imperialist impulses for foreign conquest, dispelling the Western doctrine of inevitable hegemony."
+        },
+        {
+          "zh": "“厚德载物”的伟大选择：智力与科技发明永无休止且极易被颠覆超越，唯有将“德”置于首位，才能避免陷入筋疲力竭的追赶焦虑。",
+          "en": "The Monumental Choice of 'Virtue Sustaining All Things': Technological novelties are endless and perishable; elevating moral virtue above pure cleverness shields a culture from endless, exhausting rivalry."
+        },
+        {
+          "zh": "“止于至善”破除恶性循环：面对《周易》揭示的祸福输赢无定之轮，以仁德与大善为归宿，方能让颠簸的人心与社会寻得永久安顿。",
+          "en": "Transcending Zero-Sum Cycles Through Benevolence: Confronting the volatile wheel of temporal wins and losses, anchoring society in humaneness offers restless spirits an enduring sanctuary."
+        }
       ],
       "vocabulary": [
         {
@@ -26525,10 +26655,22 @@
       "gistZh": "余秋雨先生尖锐剖析了现代社会对“成功”概念的严重畸变，鲜明提出两种截然相反的成功观：一是“把事情做成功”（建设性成功），二是“把别人比下去”（零和竞争）。讲座指出，中国传统文化始终推崇完成事业与人格修养，而历代大智者对在官位、财富、名声上碾压他人的虚荣嗤之以鼻。从老子“祸福相依”到陶渊明归园田居，中国文化的精神高地永远属于淡化竞争、躬耕自乐与守常安宁。",
       "gistEn": "Professor Yu Qiuyu dissects the modern distortion of 'success,' drawing a sharp distinction between two antithetical definitions: accomplishing meaningful work (constructive success) versus outperforming and humiliating others in zero-sum contests. Drawing on centuries of literary and philosophical wisdom, Yu reveals that classical Chinese civilization celebrated creative achievement while ridiculing bureaucratic climbing, speculative wealth, and vanity. From Laozi's dialectic of fortune and calamity to Tao Yuanming's pastoral retirement, the true crown of Chinese culture rests in de-emphasizing competition and cherishing inner peace.",
       "highlights": [
-        "两种成功的根本分野：中国文化赞许“把事情做成功”的踏实创造，坚决摒弃“把别人比下去”的零和内耗与心理畸变。",
-        "官场、财富与名声的幻象：官位程序乏味、富豪终日防范、名声异化为奴役枷锁，追逐碾压他人的所谓成就终将招致空虚与灾祸。",
-        "老子生命辩证法的告诫：“祸莫大于不知足”，踏入零和博弈的角斗场即陷入欲望深渊，动摇生命的根本安宁。",
-        "历代文人智者的共同选择：从庄子、陶渊明到苏东坡，中华第一流哲人无一歌颂击败对手，皆在田园自然与质朴交往中安顿灵魂。"
+        {
+          "zh": "两种成功的根本分野：中国文化赞许“把事情做成功”的踏实创造，坚决摒弃“把别人比下去”的零和内耗与心理畸变。",
+          "en": "The Fundamental Divide Between Two Successes: Chinese thought honors the constructive achievement of completing worthy work, while repudiating the toxic compulsion to triumph over and diminish others."
+        },
+        {
+          "zh": "官场、财富与名声的幻象：官位程序乏味、富豪终日防范、名声异化为奴役枷锁，追逐碾压他人的所谓成就终将招致空虚与灾祸。",
+          "en": "Illusions of Bureaucracy, Wealth, and Fame: Tedious bureaucratic titles, paranoia among the ultra-wealthy, and fame turned into shackles prove that status gained by stepping on peers yields only anxiety and spiritual ruin."
+        },
+        {
+          "zh": "老子生命辩证法的告诫：“祸莫大于不知足”，踏入零和博弈的角斗场即陷入欲望深渊，动摇生命的根本安宁。",
+          "en": "Laozi's Dialectical Warning on Discontent: As Laozi warned, 'No calamity is greater than discontent'; diving into the arena of zero-sum competition ensnares life in insatiable desires, sabotaging inner peace."
+        },
+        {
+          "zh": "历代文人智者的共同选择：从庄子、陶渊明到苏东坡，中华第一流哲人无一歌颂击败对手，皆在田园自然与质朴交往中安顿灵魂。",
+          "en": "The Unified Choice of Great Philosophers: From Zhuangzi and Tao Yuanming to Su Dongpo, China's greatest minds never glorified defeating rivals; they anchored their souls in pastoral nature and genuine fellowship."
+        }
       ],
       "vocabulary": [
         {
@@ -27389,10 +27531,22 @@
       "gistZh": "余秋雨先生以亲身经历的生动故事，深刻揭示了中华文化长寿秘密在平民生态中的生动体现。讲座通过对比上海戏剧学院某位通过恶性举报胜出却孤立无援的“正教授”，与那位几十年如一日温暖抚慰人心、深受全校爱戴的“门房老大爷”，击碎了“把别人比下去”的虚妄成功观。结合龚曙光对小镇“守常”力量的抒写与汶川废墟上的平民互助，余先生确立了中国文化的真正生命支柱：回归善良、健康与快乐，在守常从容中安顿永恒人生。",
       "gistEn": "Through evocative real-life memoirs, Professor Yu Qiuyu illustrates how civilizational longevity manifests in the quiet dignity of grassroots Chinese life. He contrasts a university professor who attained academic rank through destructive rivalry only to end up isolated and paranoid, with an uncredentialed campus gatekeeper who radiated boundless warmth and became the beloved moral pillar of the academy. Citing Gong Shuguang's reflections on the 'power of constancy' (*shouchang*) in small towns and the selfless solidarity observed amidst the Wenchuan earthquake ruins, Yu reaffirms the authentic Chinese definition of a successful life: goodness, health, and joy rooted in peaceful daily living.",
       "highlights": [
-        "正教授与门房老大爷的启示：通过恶性竞争踩倒同侪换来的名位带来的是无休止的防范与孤独，而以善良温暖他人的门房老大爷却拥有崇高的幸福与人格尊严。",
-        "平民生态的守常伟力：借由作家龚曙光对江南小镇的描写，阐明中华民族生生不息的核心在于顺应四时、守常知足的平民生存智慧。",
-        "废墟上的华夏韧性：余秋雨深情回忆汶川大地震废墟上平民互助的感人场景，指出不怨天尤人、默默重建家园的坚韧正是平民生态的最高展现。",
-        "人生三大朴素指标：破除虚幻浮躁的世俗追逐，将“善良、健康、快乐”确立为衡量人生价值与文化长青的至高标准。"
+        {
+          "zh": "正教授与门房老大爷的启示：通过恶性竞争踩倒同侪换来的名位带来的是无休止的防范与孤独，而以善良温暖他人的门房老大爷却拥有崇高的幸福与人格尊严。",
+          "en": "Professor vs. Gatekeeper: A Parable of Fulfillment: Prestige won by malicious rivalry breeds lifelong anxiety and isolation, whereas an unassuming campus gatekeeper who treats everyone with warmth attains authentic dignity and joy."
+        },
+        {
+          "zh": "平民生态的守常伟力：借由作家龚曙光对江南小镇的描写，阐明中华民族生生不息的核心在于顺应四时、守常知足的平民生存智慧。",
+          "en": "The Enduring Power of Grassroots Constancy: Citing writer Gong Shuguang's vignettes of Jiangnan river towns, Yu shows that China's real civilizational bedrock lies in ordinary citizens living rhythmically and gratefully with nature."
+        },
+        {
+          "zh": "废墟上的华夏韧性：余秋雨深情回忆汶川大地震废墟上平民互助的感人场景，指出不怨天尤人、默默重建家园的坚韧正是平民生态的最高展现。",
+          "en": "Resilience Upon the Ruins of Catastrophe: Recounting ordinary citizens assisting one another amid the rubble of the Wenchuan earthquake, Yu shows that quiet mutual aid without recrimination is the pinnacle of Chinese grassroots resilience."
+        },
+        {
+          "zh": "人生三大朴素指标：破除虚幻浮躁的世俗追逐，将“善良、健康、快乐”确立为衡量人生价值与文化长青的至高标准。",
+          "en": "The Three Simple Metrics of Human Life: Stripping away superficial vanity and frenzied ladder-climbing, 'Kindness, Health, and Joy' are crowned as the supreme touchstones of human worth and cultural vitality."
+        }
       ],
       "vocabulary": [
         {
@@ -28319,10 +28473,22 @@
       "gistZh": "作为“淡化竞争”大单元的压轴总结，余秋雨先生结合自身历经政治风暴、学术构陷与网络谣言的数十年人生体悟，给所有被世俗竞争困扰的心灵开出了一剂豁达良药。讲座从《红楼梦》《三国演义》的超脱诗境讲起，深情回忆自己在逆境中不计输赢撰写《世界戏剧学》与毅然辞去大学校长的生命抉择。余先生大声呼唤重温陶渊明《归去来兮辞》，拒绝将生命消耗在与宵小之徒的缠斗与官司黑洞中，退回宁静的家庭与田园，在宽广深邃的精神空间中安顿真正的自我。",
       "gistEn": "In this inspiring culmination of the unit on de-emphasizing competition, Professor Yu Qiuyu draws from his own decades of navigating political turbulence, academic smears, and media storms to offer a liberating antidote for souls trapped in modern rivalry. Evoking the transcendent poetry of *Dream of the Red Chamber* and *Romance of the Three Kingdoms*, he recalls writing his landmark *World Dramaturgy* amidst peril without regard for worldly success, as well as his voluntary resignation from high institutional office. Yu passionately invokes Tao Yuanming's *Return Home* (*Gui Qu Lai Xi Ci*), urging listeners never to squander life energy in black holes of litigation and petty polemics, but to return to family, pastoral joy, and the boundless sanctuary of the spirit.",
       "highlights": [
-        "名著开卷的超脱密码：《三国演义》“是非成败转头空”与《红楼梦》“好了歌”，共同奠定了中华文学洞穿功名输赢的宏阔精神底色。",
-        "不计输赢成就传世之作：余秋雨在“文革”破庙孤灯下撰写《世界戏剧学》与毅然辞去校长职位，印证了放下输赢算计方能成就真正的大事业。",
-        "拒绝跌入缠斗的黑洞：面对诽谤与谣言，辩论与诉讼只会让生命精力陷入无休止的内耗；无视宵小、专注文明建设才是最彻底的胜利。",
-        "“归去来兮”的精神归宿：重温陶渊明辞官归隐的文化选择，在此岸的田园常乐与彼岸的桃花源理想中，重塑宁静、自在的中国人精神故乡。"
+        {
+          "zh": "名著开卷的超脱密码：《三国演义》“是非成败转头空”与《红楼梦》“好了歌”，共同奠定了中华文学洞穿功名输赢的宏阔精神底色。",
+          "en": "The Code of Transcendence Opening Classical Masterpieces: Opening with 'Success and defeat turn to dust' in Three Kingdoms and 'Song of All Good Things' in Dream of the Red Chamber, Chinese literature is rooted in transcending worldly wins and losses."
+        },
+        {
+          "zh": "不计输赢成就传世之作：余秋雨在“文革”破庙孤灯下撰写《世界戏剧学》与毅然辞去校长职位，印证了放下输赢算计方能成就真正的大事业。",
+          "en": "Indifference to Winning Forges Immortal Works: Drafting his monumental World Drama History under a single lamp in a desolate temple during the Cultural Revolution, and later resigning his university presidency, Yu proved that releasing worldly stakes is what enables great creations."
+        },
+        {
+          "zh": "拒绝跌入缠斗的黑洞：面对诽谤与谣言，辩论与诉讼只会让生命精力陷入无休止的内耗；无视宵小、专注文明建设才是最彻底的胜利。",
+          "en": "Refusing the Black Hole of Petty Squabbles: In the face of slander, engaging in protracted debates or lawsuits only drains vitality; disregarding detractors and focusing wholly on constructive cultural work is the ultimate victory."
+        },
+        {
+          "zh": "“归去来兮”的精神归宿：重温陶渊明辞官归隐的文化选择，在此岸的田园常乐与彼岸的桃花源理想中，重塑宁静、自在的中国人精神故乡。",
+          "en": "'Return Home!' As the Soul's Final Sanctuary: Revisiting Tao Yuanming's decision to leave officialdom behind, the pastoral peace of everyday earth and the spiritual vision of Peach Blossom Spring provide a tranquil, unfettered sanctuary for the Chinese spirit."
+        }
       ],
       "vocabulary": [
         {
